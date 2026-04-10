@@ -1,0 +1,49 @@
+name: calendar_todo_app
+description: "Calendar + Todo mobile application with Google/Apple Calendar integration and interactive home widgets."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  flutter_bloc:
+  go_router:
+  get_it:
+  supabase_flutter:
+  sqflite:
+  path:
+  google_sign_in:
+  http:
+  device_calendar:
+  home_widget:
+  table_calendar:
+  freezed_annotation:
+  json_annotation:
+  dartz:
+  equatable:
+  uuid:
+  shared_preferences:
+  intl:
+  flutter_localizations:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner:
+  freezed:
+  json_serializable:
+  bloc_test:
+  mocktail:
+
+flutter:
+  uses-material-design: true
+  generate: true

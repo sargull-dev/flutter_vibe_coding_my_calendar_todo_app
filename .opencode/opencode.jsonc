@@ -1,0 +1,31 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "share": "manual",
+  "snapshot": true,
+  "instructions": [
+    "./.opencode/AGENTS.md"
+  ],
+  "plugin": [
+    "opencode-agent-memory"
+  ],
+  "mcp": {
+    "Context7": {
+      "type": "local",
+      "command": [
+        "npx",
+        "-y",
+        "@upstash/context7-mcp@latest"
+      ],
+      "enabled": true
+    },
+    "pub-dev": {
+      "type": "local",
+      "command": [
+        "npx",
+        "-y",
+        "@devqxi/pubdev-mcp-server"
+      ],
+      "enabled": true
+    }
+  }
+}
